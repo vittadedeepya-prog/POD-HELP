@@ -1,0 +1,1450 @@
+[
+  {
+    "term": "Epistemology",
+    "aliases": ["epistemic", "epistemological"],
+    "category": "Philosophy",
+    "pronunciation": "/ɪˌpɪs.təˈmɒl.ə.dʒi/",
+    "simpleMeaning": "The study of how we know what we know, and what separates true knowledge from mere opinion.",
+    "example": "Before arguing about AI consciousness, we have an epistemology problem: how can we test it?"
+  },
+  {
+    "term": "Ontology",
+    "aliases": ["ontological"],
+    "category": "Philosophy",
+    "pronunciation": "/ɒnˈtɒl.ə.dʒi/",
+    "simpleMeaning": "The branch of philosophy that studies what actually exists and how things are categorized.",
+    "example": "In software and philosophy, defining an ontology means agreeing on what entities exist in the system."
+  },
+  {
+    "term": "Heuristic",
+    "aliases": ["heuristics"],
+    "category": "Psychology",
+    "pronunciation": "/hjʊəˈrɪs.tɪk/",
+    "simpleMeaning": "A practical mental shortcut or rule of thumb used to make quick decisions without analyzing everything.",
+    "example": "Using price as a shortcut for quality is a common consumer heuristic."
+  },
+  {
+    "term": "Cognitive Dissonance",
+    "aliases": ["dissonance"],
+    "category": "Psychology",
+    "pronunciation": "/ˈkɒɡ.nɪ.tɪv ˈdɪs.ə.nəns/",
+    "simpleMeaning": "The mental discomfort you feel when holding two conflicting beliefs or acting against your own values.",
+    "example": "Smoking while knowing it causes cancer creates cognitive dissonance."
+  },
+  {
+    "term": "Stochastic",
+    "aliases": ["stochastically"],
+    "category": "Math & AI",
+    "pronunciation": "/stəˈkæs.tɪk/",
+    "simpleMeaning": "Randomly determined; having a probability pattern that can be analyzed statistically but not predicted exactly.",
+    "example": "Large language models are stochastic, meaning they sample words based on probabilities."
+  },
+  {
+    "term": "Deterministic",
+    "aliases": ["determinism"],
+    "category": "Math & AI",
+    "pronunciation": "/dɪˌtɜː.mɪˈnɪs.tɪk/",
+    "simpleMeaning": "Always producing the exact same output from the same starting input, with zero randomness.",
+    "example": "Traditional calculators are deterministic, unlike generative AI."
+  },
+  {
+    "term": "Dichotomy",
+    "aliases": ["dichotomous"],
+    "category": "Academic",
+    "pronunciation": "/daɪˈkɒt.ə.mi/",
+    "simpleMeaning": "A sharp division or contrast between two completely opposite things.",
+    "example": "The false dichotomy between growth and profitability hurts early-stage founders."
+  },
+  {
+    "term": "Paradigm",
+    "aliases": ["paradigm shift", "paradigmatic"],
+    "category": "Academic",
+    "pronunciation": "/ˈpær.ə.daɪm/",
+    "simpleMeaning": "A fundamental model, framework, or standard way of thinking about how something works.",
+    "example": "Smartphones caused a paradigm shift in how people access the internet."
+  },
+  {
+    "term": "Idiosyncratic",
+    "aliases": ["idiosyncrasy", "idiosyncrasies"],
+    "category": "Academic",
+    "pronunciation": "/ˌɪd.i.oʊ.sɪŋˈkræt.ɪk/",
+    "simpleMeaning": "Peculiar or unique to a specific person, system, or situation rather than general.",
+    "example": "That market crash was driven by idiosyncratic risk at one bank, not the whole economy."
+  },
+  {
+    "term": "Ubiquitous",
+    "aliases": ["ubiquity"],
+    "category": "Academic",
+    "pronunciation": "/juːˈbɪk.wɪ.təs/",
+    "simpleMeaning": "Present, appearing, or found everywhere at the same time.",
+    "example": "Wi-Fi has become ubiquitous in modern coffee shops and airports."
+  },
+  {
+    "term": "Obfuscate",
+    "aliases": ["obfuscation", "obfuscated"],
+    "category": "Academic",
+    "pronunciation": "/ˈɒb.fʌs.keɪt/",
+    "simpleMeaning": "To intentionally make something unclear, confusing, or hard to understand.",
+    "example": "The company used legal jargon to obfuscate the real fees in the contract."
+  },
+  {
+    "term": "Ameliorate",
+    "aliases": ["amelioration", "ameliorated"],
+    "category": "Academic",
+    "pronunciation": "/əˈmiː.li.ə.reɪt/",
+    "simpleMeaning": "To make a bad or painful situation better or more tolerable.",
+    "example": "Targeted subsidies helped ameliorate the impact of rising energy prices."
+  },
+  {
+    "term": "Exacerbate",
+    "aliases": ["exacerbated", "exacerbating", "exacerbation"],
+    "category": "Academic",
+    "pronunciation": "/ɪɡˈzæs.ə.beɪt/",
+    "simpleMeaning": "To make an existing problem, bad situation, or negative feeling worse.",
+    "example": "Raising interest rates too fast can exacerbate unemployment."
+  },
+  {
+    "term": "Juxtaposition",
+    "aliases": ["juxtapose", "juxtaposed"],
+    "category": "Academic",
+    "pronunciation": "/ˌdʒʌk.stə.pəˈzɪʃ.ən/",
+    "simpleMeaning": "Placing two contrasting things side by side to highlight their differences.",
+    "example": "The podcast opened with a stark juxtaposition of extreme wealth and poverty."
+  },
+  {
+    "term": "Zeitgeist",
+    "aliases": [],
+    "category": "Culture",
+    "pronunciation": "/ˈtsaɪt.ɡaɪst/",
+    "simpleMeaning": "The defining spirit, mood, or shared beliefs of a particular era in history.",
+    "example": "Remote work and AI anxiety capture the current cultural zeitgeist."
+  },
+  {
+    "term": "Tautology",
+    "aliases": ["tautological"],
+    "category": "Logic",
+    "pronunciation": "/tɔːˈtɒl.ə.dʒi/",
+    "simpleMeaning": "A statement that repeats the same idea twice in different words, adding no new proof.",
+    "example": "Saying 'winners win because they are better' is a circular tautology."
+  },
+  {
+    "term": "Hyperbole",
+    "aliases": ["hyperbolic"],
+    "category": "Rhetoric",
+    "pronunciation": "/haɪˈpɜː.bə.li/",
+    "simpleMeaning": "Extreme exaggeration used for emphasis, not meant to be taken literally.",
+    "example": "Calling every minor app update 'revolutionary' is pure marketing hyperbole."
+  },
+  {
+    "term": "Nuance",
+    "aliases": ["nuanced"],
+    "category": "Academic",
+    "pronunciation": "/ˈnjuː.ɑːns/",
+    "simpleMeaning": "A subtle difference in meaning, tone, or detail that makes a topic more complex.",
+    "example": "Social media debates often strip away the nuance of public policy."
+  },
+  {
+    "term": "Arbitrage",
+    "aliases": ["arbitraging"],
+    "category": "Finance",
+    "pronunciation": "/ˈɑː.bɪ.trɑːʒ/",
+    "simpleMeaning": "Taking advantage of a price or value gap between two markets to make a low-risk profit.",
+    "example": "Hiring remote talent in lower-cost cities is a form of geographic arbitrage."
+  },
+  {
+    "term": "Liquidity",
+    "aliases": ["illiquid", "liquid"],
+    "category": "Finance",
+    "pronunciation": "/lɪˈkwɪd.ə.ti/",
+    "simpleMeaning": "How quickly and easily an asset can be converted into cash without losing value.",
+    "example": "Real estate has low liquidity compared to publicly traded stocks."
+  },
+  {
+    "term": "Quantitative Easing",
+    "aliases": ["qe"],
+    "category": "Economics",
+    "pronunciation": "/ˈkwɒn.tɪ.tə.tɪv ˈiː.zɪŋ/",
+    "simpleMeaning": "When a central bank creates new money to buy bonds and pump cash into the economy.",
+    "example": "Years of quantitative easing kept borrowing rates near zero."
+  },
+  {
+    "term": "Stagflation",
+    "aliases": [],
+    "category": "Economics",
+    "pronunciation": "/stæɡˈfleɪ.ʃən/",
+    "simpleMeaning": "A painful economic mix of slow growth, high unemployment, and rising prices (inflation) at the same time.",
+    "example": "Policymakers fear stagflation because fixing inflation can hurt growth even more."
+  },
+  {
+    "term": "Fiduciary",
+    "aliases": ["fiduciaries"],
+    "category": "Finance & Law",
+    "pronunciation": "/fɪˈdjuː.ʃər.i/",
+    "simpleMeaning": "Someone legally and ethically required to act strictly in another person's best financial interest.",
+    "example": "A fiduciary advisor cannot recommend a fund just because it pays them a higher commission."
+  },
+  {
+    "term": "Amortization",
+    "aliases": ["amortize", "amortized"],
+    "category": "Finance",
+    "pronunciation": "/ˌæm.ɔː.taɪˈzeɪ.ʃən/",
+    "simpleMeaning": "Spreading out a loan repayment or an intangible asset's cost over a fixed schedule of time.",
+    "example": "Monthly mortgage payments follow an amortization schedule."
+  },
+  {
+    "term": "EBITDA",
+    "aliases": [],
+    "category": "Finance",
+    "pronunciation": "/ˈiː.bɪt.dɑː/",
+    "simpleMeaning": "Earnings Before Interest, Taxes, Depreciation, and Amortization — a measure of core operating profit.",
+    "example": "Private equity firms often value companies as a multiple of EBITDA."
+  },
+  {
+    "term": "Deflationary",
+    "aliases": ["deflation"],
+    "category": "Economics",
+    "pronunciation": "/dɪˈfleɪ.ʃən.ər.i/",
+    "simpleMeaning": "Causing prices of goods and services to fall over time, often because of higher productivity or weak demand.",
+    "example": "AI and automation could become powerful deflationary forces in software."
+  },
+  {
+    "term": "Fiat Currency",
+    "aliases": ["fiat"],
+    "category": "Economics",
+    "pronunciation": "/ˈfiː.æt/",
+    "simpleMeaning": "Government-issued money (like USD or EUR) that is not backed by gold or a physical commodity.",
+    "example": "Bitcoin fans often compare decentralized coins against traditional fiat currency."
+  },
+  {
+    "term": "Asymmetric",
+    "aliases": ["asymmetry", "asymmetrical"],
+    "category": "Strategy",
+    "pronunciation": "/ˌeɪ.sɪˈmet.rɪk/",
+    "simpleMeaning": "Uneven or unbalanced, especially when potential upside is much larger than potential downside.",
+    "example": "Angel investing is an asymmetric bet: you can lose 1x, but you can win 100x."
+  },
+  {
+    "term": "Network Effect",
+    "aliases": ["network effects"],
+    "category": "Business",
+    "pronunciation": "/ˈnet.wɜːk ɪˈfekt/",
+    "simpleMeaning": "When a product or platform becomes more valuable to every user as more people join it.",
+    "example": "Messaging apps have a strong network effect because you go where your friends are."
+  },
+  {
+    "term": "Moat",
+    "aliases": ["economic moat", "competitive moat"],
+    "category": "Business",
+    "pronunciation": "/moʊt/",
+    "simpleMeaning": "A durable competitive advantage that protects a company's profits from rivals.",
+    "example": "Proprietary data and switching costs form a strong moat for enterprise software."
+  },
+  {
+    "term": "Flywheel",
+    "aliases": ["flywheel effect"],
+    "category": "Business",
+    "pronunciation": "/ˈflaɪ.wiːl/",
+    "simpleMeaning": "A self-reinforcing loop where small wins build momentum and drive even bigger wins automatically.",
+    "example": "More drivers mean faster pickups, which attracts more riders — a classic marketplace flywheel."
+  },
+  {
+    "term": "Churn",
+    "aliases": ["churn rate"],
+    "category": "Business",
+    "pronunciation": "/tʃɜːrn/",
+    "simpleMeaning": "The percentage of customers or subscribers who cancel or stop using a service over a period.",
+    "example": "High churn makes it hard for a SaaS startup to grow even with good marketing."
+  },
+  {
+    "term": "Unit Economics",
+    "aliases": [],
+    "category": "Business",
+    "pronunciation": "/ˈjuː.nɪt ˌek.əˈnɒm.ɪks/",
+    "simpleMeaning": "The direct revenue and cost associated with a single customer or single item sold.",
+    "example": "If you lose money on every delivery, scaling up won't fix your unit economics."
+  },
+  {
+    "term": "Vector Embedding",
+    "aliases": ["embeddings", "embedding"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈvek.tər ɪmˈbed.ɪŋ/",
+    "simpleMeaning": "Turning words, images, or concepts into lists of numbers so AI can measure how similar they are in meaning.",
+    "example": "Semantic search uses vector embeddings to find relevant docs even without exact keyword matches."
+  },
+  {
+    "term": "Transformer",
+    "aliases": ["transformers"],
+    "category": "AI & Tech",
+    "pronunciation": "/trænsˈfɔːr.mər/",
+    "simpleMeaning": "The neural network architecture behind modern LLMs that uses 'attention' to understand context across text.",
+    "example": "GPT and Gemini are both built on the Transformer architecture."
+  },
+  {
+    "term": "Backpropagation",
+    "aliases": ["backprop"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˌbæk.prɒp.əˈɡeɪ.ʃən/",
+    "simpleMeaning": "The training method where a neural network measures its error and works backward to adjust its weights.",
+    "example": "Backpropagation lets deep learning models improve over millions of training examples."
+  },
+  {
+    "term": "Hallucination",
+    "aliases": ["hallucinate", "hallucinating", "hallucinations"],
+    "category": "AI & Tech",
+    "pronunciation": "/həˌluː.sɪˈneɪ.ʃən/",
+    "simpleMeaning": "When an AI model confidently invents false facts, fake citations, or nonexistent details.",
+    "example": "Grounding AI answers in search results helps reduce hallucination."
+  },
+  {
+    "term": "Latency",
+    "aliases": [],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈleɪ.tən.si/",
+    "simpleMeaning": "The delay between sending a request and receiving the first response.",
+    "example": "Voice assistants need ultra-low latency so conversations feel natural."
+  },
+  {
+    "term": "Throughput",
+    "aliases": [],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈθruː.pʊt/",
+    "simpleMeaning": "The total amount of data, requests, or tasks a system can process per second or minute.",
+    "example": "Batching requests increased our GPU inference throughput."
+  },
+  {
+    "term": "Idempotent",
+    "aliases": ["idempotency"],
+    "category": "Software",
+    "pronunciation": "/ˌaɪ.demˈpoʊ.tənt/",
+    "simpleMeaning": "An operation that gives the exact same result whether you run it once or repeat it multiple times.",
+    "example": "Payment APIs use idempotency keys so a network retry doesn't charge your card twice."
+  },
+  {
+    "term": "Zero-Knowledge Proof",
+    "aliases": ["zero-knowledge", "zkp"],
+    "category": "Cryptography",
+    "pronunciation": "/ˈzɪə.roʊ ˈnɒl.ɪdʒ/",
+    "simpleMeaning": "A cryptographic method to prove something is true without revealing the underlying secret data.",
+    "example": "With a zero-knowledge proof, you can prove you're over 18 without sharing your birthdate."
+  },
+  {
+    "term": "Entropy",
+    "aliases": ["entropic"],
+    "category": "Science",
+    "pronunciation": "/ˈen.trə.pi/",
+    "simpleMeaning": "A measure of disorder, randomness, or energy spread out in a system — things naturally drift toward chaos.",
+    "example": "Without constant maintenance, codebases suffer from software entropy."
+  },
+  {
+    "term": "Falsifiable",
+    "aliases": ["falsifiability"],
+    "category": "Science",
+    "pronunciation": "/ˈfɔːl.sɪ.faɪ.ə.bəl/",
+    "simpleMeaning": "Capable of being proven wrong by an experiment or observation — the hallmark of real science.",
+    "example": "A theory that explains every possible outcome isn't falsifiable."
+  },
+  {
+    "term": "Empirical",
+    "aliases": ["empirically", "empiricism"],
+    "category": "Science",
+    "pronunciation": "/ɪmˈpɪr.ɪ.kəl/",
+    "simpleMeaning": "Based on real-world observation, measurement, and experiments rather than pure theory.",
+    "example": "We need empirical data from users, not just guesses in a conference room."
+  },
+  {
+    "term": "Confounding Variable",
+    "aliases": ["confounder", "confounders", "confounding"],
+    "category": "Statistics",
+    "pronunciation": "/kənˈfaʊn.dɪŋ/",
+    "simpleMeaning": "A hidden third factor that influences both cause and effect, creating a misleading correlation.",
+    "example": "Ice cream sales and drownings rise together, but hot weather is the confounding variable."
+  },
+  {
+    "term": "Bayesian",
+    "aliases": ["bayes", "priors", "posterior"],
+    "category": "Statistics",
+    "pronunciation": "/ˈbeɪ.zi.ən/",
+    "simpleMeaning": "Updating your belief or probability estimate step by step as new evidence arrives.",
+    "example": "Good forecasters think like Bayesians: start with a prior, then update on new data."
+  },
+  {
+    "term": "Counterfactual",
+    "aliases": ["counterfactuals"],
+    "category": "Logic & Science",
+    "pronunciation": "/ˌkaʊn.tərˈfæk.tʃu.əl/",
+    "simpleMeaning": "Thinking about what would have happened if a past event or choice had been different.",
+    "example": "To judge a policy, you have to ask the counterfactual: what would have happened without it?"
+  },
+  {
+    "term": "Neuroplasticity",
+    "aliases": ["plasticity"],
+    "category": "Neuroscience",
+    "pronunciation": "/ˌnjʊə.roʊ.plæsˈtɪs.ə.ti/",
+    "simpleMeaning": "The brain's ability to rewire itself, form new connections, and adapt throughout life.",
+    "example": "Learning a musical instrument triggers neuroplasticity even in adults."
+  },
+  {
+    "term": "Cortisol",
+    "aliases": [],
+    "category": "Health & Bio",
+    "pronunciation": "/ˈkɔː.tɪ.zɒl/",
+    "simpleMeaning": "The body's primary stress hormone, which spikes during danger or chronic stress and affects sleep and energy.",
+    "example": "Morning sunlight helps regulate your daily cortisol curve."
+  },
+  {
+    "term": "Circadian Rhythm",
+    "aliases": ["circadian"],
+    "category": "Health & Bio",
+    "pronunciation": "/sɜːˈkeɪ.di.ən/",
+    "simpleMeaning": "Your body's internal 24-hour biological clock that controls sleep, alertness, and hormone cycles.",
+    "example": "Bright screens at midnight can disrupt your circadian rhythm."
+  },
+  {
+    "term": "Epigenetics",
+    "aliases": ["epigenetic"],
+    "category": "Biology",
+    "pronunciation": "/ˌep.ɪ.dʒəˈnet.ɪks/",
+    "simpleMeaning": "How lifestyle and environment turn your genes on or off without changing your actual DNA sequence.",
+    "example": "Diet, exercise, and stress can leave epigenetic marks on how genes are expressed."
+  },
+  {
+    "term": "Autophagy",
+    "aliases": [],
+    "category": "Health & Bio",
+    "pronunciation": "/ɔːˈtɒf.ə.dʒi/",
+    "simpleMeaning": "The body's cellular recycling process where cells clean out and reuse damaged parts.",
+    "example": "Researchers study fasting and exercise for how they stimulate autophagy."
+  },
+  {
+    "term": "Microbiome",
+    "aliases": [],
+    "category": "Health & Bio",
+    "pronunciation": "/ˌmaɪ.kroʊˈbaɪ.oʊm/",
+    "simpleMeaning": "The trillions of bacteria and microbes living in your gut and body that affect digestion and immunity.",
+    "example": "Fermented foods and fiber support a diverse gut microbiome."
+  },
+  {
+    "term": "Mitochondria",
+    "aliases": ["mitochondrial"],
+    "category": "Biology",
+    "pronunciation": "/ˌmaɪ.təˈkɒn.dri.ə/",
+    "simpleMeaning": "The tiny power plants inside your cells that convert food and oxygen into usable energy (ATP).",
+    "example": "Zone 2 cardio improves mitochondrial health and endurance."
+  },
+  {
+    "term": "Telomere",
+    "aliases": ["telomeres"],
+    "category": "Biology",
+    "pronunciation": "/ˈtel.ə.mɪər/",
+    "simpleMeaning": "Protective caps at the ends of chromosomes that gradually shorten as cells age and divide.",
+    "example": "Chronic stress has been linked to faster telomere shortening."
+  },
+  {
+    "term": "Utilitarianism",
+    "aliases": ["utilitarian"],
+    "category": "Philosophy",
+    "pronunciation": "/juːˌtɪl.ɪˈteə.ri.ə.nɪ.zəm/",
+    "simpleMeaning": "An ethical view that the right action is whatever produces the greatest good for the greatest number of people.",
+    "example": "Public health triage often relies on utilitarianism."
+  },
+  {
+    "term": "Stoicism",
+    "aliases": ["stoic"],
+    "category": "Philosophy",
+    "pronunciation": "/ˈstoʊ.ɪ.sɪ.zəm/",
+    "simpleMeaning": "An ancient philosophy focused on controlling your own reactions, accepting what you can't control, and acting with virtue.",
+    "example": "Marcus Aurelius's Meditations is a classic text of Stoicism."
+  },
+  {
+    "term": "Nihilism",
+    "aliases": ["nihilistic", "nihilist"],
+    "category": "Philosophy",
+    "pronunciation": "/ˈnaɪ.ɪ.lɪ.zəm/",
+    "simpleMeaning": "The belief that life has no built-in meaning, purpose, or objective moral value.",
+    "example": "Modernism struggled to answer the rise of nihilism."
+  },
+  {
+    "term": "Hegemony",
+    "aliases": ["hegemonic"],
+    "category": "Geopolitics",
+    "pronunciation": "/hɪˈɡem.ə.ni/",
+    "simpleMeaning": "Dominant leadership or influence by one country, group, or ideology over others.",
+    "example": "The podcast debated the future of US dollar hegemony in global trade."
+  },
+  {
+    "term": "Realpolitik",
+    "aliases": [],
+    "category": "Geopolitics",
+    "pronunciation": "/reɪˈɑːl.pɒl.ɪ.tiːk/",
+    "simpleMeaning": "Politics based strictly on practical power and national interests rather than moral ideals.",
+    "example": "Forming alliances with rival regimes for oil security is pure realpolitik."
+  },
+  {
+    "term": "Sovereignty",
+    "aliases": ["sovereign"],
+    "category": "Geopolitics",
+    "pronunciation": "/ˈsɒv.rən.ti/",
+    "simpleMeaning": "The supreme authority of a nation or state to govern itself without outside interference.",
+    "example": "Data sovereignty laws require user data to stay inside national borders."
+  },
+  {
+    "term": "Multilateral",
+    "aliases": ["unilateral", "bilateral"],
+    "category": "Geopolitics",
+    "pronunciation": "/ˌmʌl.tiˈlæt.ər.əl/",
+    "simpleMeaning": "Involving three or more countries or parties working together on an agreement.",
+    "example": "Climate treaties usually require multilateral cooperation."
+  },
+  {
+    "term": "Precedent",
+    "aliases": ["unprecedented"],
+    "category": "Law & Policy",
+    "pronunciation": "/ˈpres.ɪ.dənt/",
+    "simpleMeaning": "An earlier event, rule, or court decision that serves as a guide for future similar cases.",
+    "example": "That Supreme Court ruling set a major precedent for AI copyright."
+  },
+  {
+    "term": "Pragmatic",
+    "aliases": ["pragmatism"],
+    "category": "Academic",
+    "pronunciation": "/præɡˈmæt.ɪk/",
+    "simpleMeaning": "Dealing with things sensibly and realistically based on what actually works, not pure theory.",
+    "example": "We took a pragmatic approach: ship a simple version first, then iterate."
+  },
+  {
+    "term": "Dogma",
+    "aliases": ["dogmatic"],
+    "category": "Philosophy",
+    "pronunciation": "/ˈdɒɡ.mə/",
+    "simpleMeaning": "A set of beliefs laid down as absolute truth that followers are expected not to question.",
+    "example": "Good science challenges dogma whenever new evidence appears."
+  },
+  {
+    "term": "Anecdotal",
+    "aliases": ["anecdote"],
+    "category": "Science",
+    "pronunciation": "/ˌæn.ɪkˈdoʊ.təl/",
+    "simpleMeaning": "Based on personal stories or isolated examples rather than systematic scientific data.",
+    "example": "My cousin tried it and felt great is anecdotal evidence, not a clinical trial."
+  },
+  {
+    "term": "Correlation",
+    "aliases": ["correlated", "causation"],
+    "category": "Statistics",
+    "pronunciation": "/ˌkɒr.əˈleɪ.ʃən/",
+    "simpleMeaning": "A statistical link where two things move together — though one doesn't necessarily cause the other.",
+    "example": "Correlation does not imply causation."
+  },
+  {
+    "term": "Monopolistic",
+    "aliases": ["monopoly", "oligopoly"],
+    "category": "Economics",
+    "pronunciation": "/məˌnɒp.əˈlɪs.tɪk/",
+    "simpleMeaning": "Controlling almost an entire market with little or no real competition.",
+    "example": "Antitrust regulators target monopolistic behavior that blocks rivals."
+  },
+  {
+    "term": "Existential",
+    "aliases": [],
+    "category": "Philosophy",
+    "pronunciation": "/ˌeɡ.zɪˈsten.ʃəl/",
+    "simpleMeaning": "Relating to human existence itself, or posing a threat to the very survival of something.",
+    "example": "Unchecked climate change or rogue AI could pose an existential risk."
+  },
+  {
+    "term": "Cacophony",
+    "aliases": ["cacophonous"],
+    "category": "Academic",
+    "pronunciation": "/kəˈkɒf.ə.ni/",
+    "simpleMeaning": "A harsh, chaotic mixture of loud, clashing sounds or voices.",
+    "example": "Modern news feeds often feel like a cacophony of outrage."
+  },
+  {
+    "term": "Ephemeral",
+    "aliases": [],
+    "category": "Academic",
+    "pronunciation": "/ɪˈfem.ər.əl/",
+    "simpleMeaning": "Lasting for only a very short time; fleeting or temporary.",
+    "example": "Social media trends are ephemeral compared to classic books."
+  },
+  {
+    "term": "Esoteric",
+    "aliases": [],
+    "category": "Academic",
+    "pronunciation": "/ˌes.əˈter.ɪk/",
+    "simpleMeaning": "Understood by or meant for only a small group of people with specialized knowledge.",
+    "example": "Podcasts can make esoteric physics topics feel approachable."
+  },
+  {
+    "term": "Panacea",
+    "aliases": [],
+    "category": "Academic",
+    "pronunciation": "/ˌpæn.əˈsiː.ə/",
+    "simpleMeaning": "A magical cure-all solution for every problem or difficulty.",
+    "example": "AI is powerful, but it's not a panacea for broken company culture."
+  },
+  {
+    "term": "Sycophant",
+    "aliases": ["sycophancy", "sycophantic"],
+    "category": "Psychology",
+    "pronunciation": "/ˈsɪk.ə.fænt/",
+    "simpleMeaning": "Someone who flatters powerful people insincerely just to gain favor or advantage.",
+    "example": "Leaders surrounded by sycophants rarely hear the truth before a crisis."
+  },
+  {
+    "term": "Dunning-Kruger Effect",
+    "aliases": ["dunning-kruger"],
+    "category": "Psychology",
+    "pronunciation": "/ˈdʌn.ɪŋ ˈkruː.ɡər/",
+    "simpleMeaning": "A bias where beginners with little knowledge overestimate their skill, while experts underestimate theirs.",
+    "example": "After one weekend of trading crypto, he hit peak Dunning-Kruger."
+  },
+  {
+    "term": "Confirmation Bias",
+    "aliases": [],
+    "category": "Psychology",
+    "pronunciation": "/ˌkɒn.fəˈmeɪ.ʃən ˈbaɪ.əs/",
+    "simpleMeaning": "The tendency to search for and believe information that confirms what you already think.",
+    "example": "Algorithms feed confirmation bias by showing you only viewpoints you agree with."
+  },
+  {
+    "term": "Zero-Sum Game",
+    "aliases": ["zero-sum", "positive-sum"],
+    "category": "Economics",
+    "pronunciation": "/ˈzɪə.roʊ sʌm/",
+    "simpleMeaning": "A situation where one person's gain is strictly equal to another person's loss.",
+    "example": "Poker is a zero-sum game, whereas trade and innovation can be positive-sum."
+  },
+  {
+    "term": "Incentive Alignment",
+    "aliases": ["incentive", "incentives", "perverse incentive"],
+    "category": "Economics",
+    "pronunciation": "/ɪnˈsen.tɪv/",
+    "simpleMeaning": "Designing rewards so that what's best for one person is also best for everyone else.",
+    "example": "Show me the incentive and I'll show you the outcome."
+  },
+  {
+    "term": "Moral Hazard",
+    "aliases": [],
+    "category": "Economics",
+    "pronunciation": "/ˈmɒr.əl ˈhæz.ərd/",
+    "simpleMeaning": "Taking bigger risks because you know someone else will pay the price if things go wrong.",
+    "example": "Bailing out reckless banks can create moral hazard for the future."
+  },
+  {
+    "term": "Externalities",
+    "aliases": ["externality", "negative externality"],
+    "category": "Economics",
+    "pronunciation": "/ˌek.stɜːˈnæl.ə.ti/",
+    "simpleMeaning": "A side effect or cost of an activity that affects bystanders who didn't choose to be involved.",
+    "example": "Factory pollution is a classic negative externality."
+  },
+  {
+    "term": "Inference",
+    "aliases": ["infer", "inferencing"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈɪn.fər.əns/",
+    "simpleMeaning": "Using an already-trained AI model to make predictions or generate answers on new inputs.",
+    "example": "Training costs a lot once, but inference costs add up every time a user asks a question."
+  },
+  {
+    "term": "Fine-Tuning",
+    "aliases": ["fine-tune", "fine-tuned"],
+    "category": "AI & Tech",
+    "pronunciation": "/faɪn ˈtjuː.nɪŋ/",
+    "simpleMeaning": "Taking a general pre-trained AI model and training it a bit more on specialized data for a specific task.",
+    "example": "They fine-tuned the open-source model on medical transcripts."
+  },
+  {
+    "term": "Context Window",
+    "aliases": [],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈkɒn.tekst ˈwɪn.doʊ/",
+    "simpleMeaning": "The maximum amount of text (in tokens) an AI model can read and remember at one time.",
+    "example": "A larger context window lets you paste an entire book into the prompt."
+  },
+  {
+    "term": "Tokenization",
+    "aliases": ["tokens", "tokenizer"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˌtoʊ.kən.aɪˈzeɪ.ʃən/",
+    "simpleMeaning": "Breaking text into small chunks (words or word pieces) so an AI model can process it as numbers.",
+    "example": "One word is usually around 1.3 tokens after tokenization."
+  },
+  {
+    "term": "Alignment",
+    "aliases": ["ai alignment", "misaligned"],
+    "category": "AI & Tech",
+    "pronunciation": "/əˈlaɪn.mənt/",
+    "simpleMeaning": "Making sure AI systems pursue goals that match human values and intentions safely.",
+    "example": "AI alignment research tries to prevent powerful models from taking harmful shortcuts."
+  },
+  {
+    "term": "Emergent Behavior",
+    "aliases": ["emergent", "emergence"],
+    "category": "Science & AI",
+    "pronunciation": "/ɪˈmɜː.dʒənt/",
+    "simpleMeaning": "Complex abilities or patterns that suddenly appear when a system grows big enough, even though they weren't programmed directly.",
+    "example": "Flocking birds and reasoning in large AI models are examples of emergence."
+  },
+  {
+    "term": "Anthropomorphic",
+    "aliases": ["anthropomorphize", "anthropomorphism"],
+    "category": "Psychology",
+    "pronunciation": "/ˌæn.θrə.pəˈmɔː.fɪk/",
+    "simpleMeaning": "Treating animals, objects, or AI as if they have human feelings, intentions, or consciousness.",
+    "example": "It's easy to anthropomorphize a chatbot when it says 'I feel sorry for you'."
+  },
+  {
+    "term": "Semantic",
+    "aliases": ["semantics"],
+    "category": "Linguistics",
+    "pronunciation": "/sɪˈmæn.tɪk/",
+    "simpleMeaning": "Relating to the actual meaning of words and sentences, rather than just spelling or syntax.",
+    "example": "Don't get stuck on semantics — we actually agree on the core idea."
+  },
+  {
+    "term": "Syntactic",
+    "aliases": ["syntax"],
+    "category": "Linguistics",
+    "pronunciation": "/sɪnˈtæk.tɪk/",
+    "simpleMeaning": "Relating to grammar and the structural rules for arranging words or code.",
+    "example": "A missing semicolon is a syntax error, not a logic bug."
+  },
+  {
+    "term": "Dialectical",
+    "aliases": ["dialectic"],
+    "category": "Philosophy",
+    "pronunciation": "/ˌdaɪ.əˈlek.tɪ.kəl/",
+    "simpleMeaning": "Arriving at truth by debating opposing ideas back and forth until a stronger synthesis emerges.",
+    "example": "Long-form podcasts work well as a dialectical space for testing ideas."
+  },
+  {
+    "term": "Phenomenology",
+    "aliases": ["phenomenological"],
+    "category": "Philosophy",
+    "pronunciation": "/fɪˌnɒm.ɪˈnɒl.ə.dʒi/",
+    "simpleMeaning": "The study of direct conscious experience — what something actually feels like from the inside.",
+    "example": "Brain scans show neurons firing, but phenomenology asks what pain actually feels like."
+  },
+  {
+    "term": "Solipsism",
+    "aliases": ["solipsistic"],
+    "category": "Philosophy",
+    "pronunciation": "/ˈsɒl.ɪp.sɪ.zəm/",
+    "simpleMeaning": "The extreme philosophical idea that only your own mind is certain to exist.",
+    "example": "Scrolling personalized feeds all day can feel like digital solipsism."
+  },
+  {
+    "term": "Meritocracy",
+    "aliases": ["meritocratic"],
+    "category": "Society",
+    "pronunciation": "/ˌmer.ɪˈtɒk.rə.si/",
+    "simpleMeaning": "A system where people advance based on talent, effort, and results rather than wealth or connections.",
+    "example": "Open-source software is often praised as a meritocracy."
+  },
+  {
+    "term": "Bureaucracy",
+    "aliases": ["bureaucratic"],
+    "category": "Society",
+    "pronunciation": "/bjʊəˈrɒk.rə.si/",
+    "simpleMeaning": "A large administrative system with strict rules, hierarchy, and paperwork that often slows things down.",
+    "example": "Startups move fast because they have almost zero bureaucracy."
+  },
+  {
+    "term": "Orthogonal",
+    "aliases": ["orthogonality"],
+    "category": "Math & Tech",
+    "pronunciation": "/ɔːˈθɒɡ.ə.nəl/",
+    "simpleMeaning": "Completely independent or unrelated — changing one thing has zero effect on the other.",
+    "example": "Intelligence and morality can be orthogonal traits in an AI system."
+  },
+  {
+    "term": "Pareto Principle",
+    "aliases": ["pareto", "pareto optimal"],
+    "category": "Economics",
+    "pronunciation": "/pəˈreɪ.toʊ/",
+    "simpleMeaning": "The 80/20 rule: roughly 80% of results come from 20% of the causes or effort.",
+    "example": "Using the Pareto principle, focus on the 20% of features users love most."
+  },
+  {
+    "term": "Antifragile",
+    "aliases": ["antifragility"],
+    "category": "Strategy",
+    "pronunciation": "/ˌæn.tiˈfrædʒ.aɪl/",
+    "simpleMeaning": "Systems that don't just survive stress and chaos — they actually get stronger from it.",
+    "example": "Muscles are antifragile: lifting heavy weights makes them grow stronger."
+  },
+  {
+    "term": "Black Swan",
+    "aliases": ["black swan event"],
+    "category": "Strategy",
+    "pronunciation": "/blæk swɒn/",
+    "simpleMeaning": "A super rare, unpredictable event with massive impact that everyone explains away in hindsight.",
+    "example": "A global pandemic shutting down air travel overnight was a classic black swan."
+  },
+  {
+    "term": "Survivorship Bias",
+    "aliases": [],
+    "category": "Statistics",
+    "pronunciation": "/sərˈvaɪ.vər.ʃɪp ˈbaɪ.əs/",
+    "simpleMeaning": "Focusing only on the winners who survived while ignoring all the failures who dropped out.",
+    "example": "Studying only billionaire college dropouts is textbook survivorship bias."
+  },
+  {
+    "term": "First Principles",
+    "aliases": ["first-principles"],
+    "category": "Strategy",
+    "pronunciation": "/fɜːrst ˈprɪn.sə.pəlz/",
+    "simpleMeaning": "Breaking a problem down to its most basic, undeniable truths and building up from scratch.",
+    "example": "Instead of copying competitors, they redesigned the battery from first principles."
+  },
+  {
+    "term": "Sunk Cost Fallacy",
+    "aliases": ["sunk cost"],
+    "category": "Psychology",
+    "pronunciation": "/sʌŋk kɒst ˈfæl.ə.si/",
+    "simpleMeaning": "Continuing a bad project or habit just because you already spent time or money on it.",
+    "example": "Staying in a failing startup for 5 more years out of pride is the sunk cost fallacy."
+  },
+  {
+    "term": "Byzantine",
+    "aliases": ["byzantine fault"],
+    "category": "Tech & History",
+    "pronunciation": "/ˈbɪz.ən.tiːn/",
+    "simpleMeaning": "Overly complicated and secretive, or in distributed systems, handling nodes that lie or fail unpredictably.",
+    "example": "Blockchains use Byzantine fault tolerance to agree on transactions without a central boss."
+  },
+  {
+    "term": "Cryptographic",
+    "aliases": ["cryptography"],
+    "category": "Tech",
+    "pronunciation": "/ˌkrɪp.təˈɡræf.ɪk/",
+    "simpleMeaning": "Using math to scramble and protect information so only authorized people can read or verify it.",
+    "example": "HTTPS uses cryptographic keys to keep your passwords safe on public Wi-Fi."
+  },
+  {
+    "term": "Consensus",
+    "aliases": [],
+    "category": "Academic & Tech",
+    "pronunciation": "/kənˈsen.səs/",
+    "simpleMeaning": "General agreement among a group of people or nodes in a network.",
+    "example": "Scientific consensus forms when independent studies point to the same conclusion."
+  },
+  {
+    "term": "De Facto",
+    "aliases": [],
+    "category": "Law & Society",
+    "pronunciation": "/deɪ ˈfæk.toʊ/",
+    "simpleMeaning": "Existing in reality or practice, even if not officially written into law.",
+    "example": "English is the de facto language of international aviation."
+  },
+  {
+    "term": "De Jure",
+    "aliases": [],
+    "category": "Law & Society",
+    "pronunciation": "/deɪ ˈdʒʊə.ri/",
+    "simpleMeaning": "Official according to written law or formal rules, even if practice differs.",
+    "example": "De jure equality on paper doesn't always mean equal outcomes in practice."
+  },
+  {
+    "term": "Status Quo",
+    "aliases": [],
+    "category": "Academic",
+    "pronunciation": "/ˌsteɪ.təs ˈkwoʊ/",
+    "simpleMeaning": "The existing state of affairs — how things are right now.",
+    "example": "Incumbent companies usually prefer to protect the status quo."
+  },
+  {
+    "term": "Quid Pro Quo",
+    "aliases": [],
+    "category": "Law & Business",
+    "pronunciation": "/ˌkwɪd proʊ ˈkwoʊ/",
+    "simpleMeaning": "A favor or advantage granted in return for something else — 'this for that'.",
+    "example": "Political donations become illegal when tied to an explicit quid pro quo."
+  },
+  {
+    "term": "Ad Hoc",
+    "aliases": [],
+    "category": "Academic",
+    "pronunciation": "/ˌæd ˈhɒk/",
+    "simpleMeaning": "Created or done for one specific, immediate purpose rather than planned in advance.",
+    "example": "We set up an ad hoc committee to fix the outage."
+  },
+  {
+    "term": "A Priori",
+    "aliases": [],
+    "category": "Philosophy",
+    "pronunciation": "/ˌɑː priˈɔː.raɪ/",
+    "simpleMeaning": "Known or reasoned purely through logic before any real-world observation or experiment.",
+    "example": "You know a priori that all triangles have three sides."
+  },
+  {
+    "term": "Post Hoc",
+    "aliases": [],
+    "category": "Logic",
+    "pronunciation": "/ˌpoʊst ˈhɒk/",
+    "simpleMeaning": "Assuming that because B happened after A, A must have caused B.",
+    "example": "Just because it rained after you washed your car doesn't mean washing caused the rain — that's post hoc reasoning."
+  },
+  {
+    "term": "Ceteris Paribus",
+    "aliases": [],
+    "category": "Economics",
+    "pronunciation": "/ˌket.ər.ɪs ˈpær.ɪ.bəs/",
+    "simpleMeaning": "Latin for 'all other things being equal' — used when isolating one variable's effect.",
+    "example": "Ceteris paribus, higher prices reduce demand."
+  },
+  {
+    "term": "Proliferation",
+    "aliases": ["proliferate", "proliferating"],
+    "category": "Academic",
+    "pronunciation": "/prəˌlɪf.əˈreɪ.ʃən/",
+    "simpleMeaning": "Rapid multiplication or spread of something in large numbers.",
+    "example": "The proliferation of podcasts has created shows for every niche."
+  },
+  {
+    "term": "Disseminate",
+    "aliases": ["dissemination", "disseminated"],
+    "category": "Academic",
+    "pronunciation": "/dɪˈsem.ɪ.neɪt/",
+    "simpleMeaning": "To spread information, ideas, or knowledge widely.",
+    "example": "The internet lets researchers disseminate findings in seconds."
+  },
+  {
+    "term": "Synthesize",
+    "aliases": ["synthesis", "synthesizing"],
+    "category": "Academic",
+    "pronunciation": "/ˈsɪn.θə.saɪz/",
+    "simpleMeaning": "To combine separate pieces of information or ideas into one coherent whole.",
+    "example": "Great interviewers synthesize complex research into plain stories."
+  },
+  {
+    "term": "Extrapolate",
+    "aliases": ["extrapolation", "extrapolating"],
+    "category": "Statistics",
+    "pronunciation": "/ɪkˈstræp.ə.leɪt/",
+    "simpleMeaning": "To estimate or predict future trends by extending known data beyond its current range.",
+    "example": "Don't extrapolate one good month of sales into a 10-year forecast."
+  },
+  {
+    "term": "Interpolate",
+    "aliases": ["interpolation"],
+    "category": "Statistics",
+    "pronunciation": "/ɪnˈtɜː.pə.leɪt/",
+    "simpleMeaning": "To estimate an unknown value that lies between two known data points.",
+    "example": "Video frame interpolation creates smooth slow-motion between frames."
+  },
+  {
+    "term": "Granular",
+    "aliases": ["granularity"],
+    "category": "Tech & Business",
+    "pronunciation": "/ˈɡræn.jə.lər/",
+    "simpleMeaning": "Highly detailed, broken down into small, specific pieces.",
+    "example": "We need more granular metrics than just total monthly visits."
+  },
+  {
+    "term": "Bespoke",
+    "aliases": [],
+    "category": "Business",
+    "pronunciation": "/bɪˈspoʊk/",
+    "simpleMeaning": "Custom-made or tailored specifically for one customer or use case.",
+    "example": "Enterprise clients often pay extra for bespoke integrations."
+  },
+  {
+    "term": "Agnostic",
+    "aliases": ["platform-agnostic", "model-agnostic"],
+    "category": "Tech",
+    "pronunciation": "/æɡˈnɒs.tɪk/",
+    "simpleMeaning": "Designed to work with any underlying system, vendor, or tool without locking you in.",
+    "example": "Our backend is cloud-agnostic, so it runs on AWS or Google Cloud."
+  },
+  {
+    "term": "Composable",
+    "aliases": ["composability"],
+    "category": "Tech",
+    "pronunciation": "/kəmˈpoʊ.zə.bəl/",
+    "simpleMeaning": "Built from modular, interchangeable building blocks that snap together cleanly.",
+    "example": "Modern web apps favor composable APIs over giant monoliths."
+  },
+  {
+    "term": "Monolith",
+    "aliases": ["monolithic"],
+    "category": "Tech",
+    "pronunciation": "/ˈmɒn.ə.lɪθ/",
+    "simpleMeaning": "A single, massive, tightly coupled system or organization that is hard to split apart.",
+    "example": "Many startups begin with a monolith before splitting into microservices."
+  },
+  {
+    "term": "Tech Debt",
+    "aliases": ["technical debt"],
+    "category": "Software",
+    "pronunciation": "/tek det/",
+    "simpleMeaning": "The future cost of taking quick-and-dirty coding shortcuts today instead of building it cleanly.",
+    "example": "Shipping fast is great, as long as you pay down tech debt later."
+  },
+  {
+    "term": "Bottleneck",
+    "aliases": ["bottlenecks"],
+    "category": "Operations",
+    "pronunciation": "/ˈbɒt.əl.nek/",
+    "simpleMeaning": "The single narrowest point in a process that slows down the entire system.",
+    "example": "Chip packaging, not wafer design, became the supply chain bottleneck."
+  },
+  {
+    "term": "Scalability",
+    "aliases": ["scalable"],
+    "category": "Tech & Business",
+    "pronunciation": "/ˌskeɪ.ləˈbɪl.ə.ti/",
+    "simpleMeaning": "The ability of a system or business to handle 10x or 100x growth smoothly without breaking.",
+    "example": "Software has near-infinite scalability compared to human consulting."
+  },
+  {
+    "term": "Disintermediation",
+    "aliases": ["disintermediate"],
+    "category": "Business",
+    "pronunciation": "/ˌdɪs.ɪn.tər.miː.diˈeɪ.ʃən/",
+    "simpleMeaning": "Cutting out middlemen (brokers, distributors) so creators or buyers connect directly.",
+    "example": "Substack and YouTube enabled the disintermediation of traditional media."
+  },
+  {
+    "term": "Commoditize",
+    "aliases": ["commoditization", "commoditized"],
+    "category": "Business",
+    "pronunciation": "/kəˈmɒd.ɪ.taɪz/",
+    "simpleMeaning": "Turning a once-special product into an interchangeable generic item where price is the only difference.",
+    "example": "Open-source models are rapidly commoditizing basic text generation."
+  },
+  {
+    "term": "Synergy",
+    "aliases": ["synergistic"],
+    "category": "Business",
+    "pronunciation": "/ˈsɪn.ər.dʒi/",
+    "simpleMeaning": "When two teams or products work together to produce a better result than they could alone.",
+    "example": "Hardware and software synergy makes the user experience seamless."
+  },
+  {
+    "term": "Cannibalization",
+    "aliases": ["cannibalize"],
+    "category": "Business",
+    "pronunciation": "/ˌkæn.ɪ.bəl.aɪˈzeɪ.ʃən/",
+    "simpleMeaning": "When a company's new product steals sales from its own existing product.",
+    "example": "The iPhone cannibalized iPod sales, which was better than letting a rival do it."
+  },
+  {
+    "term": "CAC",
+    "aliases": ["customer acquisition cost"],
+    "category": "Business",
+    "pronunciation": "/kæk/",
+    "simpleMeaning": "Customer Acquisition Cost — how much money you spend on marketing and sales to win one new customer.",
+    "example": "Rising ad prices pushed our CAC above what a customer spends in year one."
+  },
+  {
+    "term": "LTV",
+    "aliases": ["lifetime value"],
+    "category": "Business",
+    "pronunciation": "/ˌel.tiːˈviː/",
+    "simpleMeaning": "Lifetime Value — the total net profit a business expects to earn from a customer over their entire relationship.",
+    "example": "Healthy SaaS businesses aim for an LTV that is at least 3x their CAC."
+  },
+  {
+    "term": "Macroeconomic",
+    "aliases": ["macro", "macroeconomics"],
+    "category": "Economics",
+    "pronunciation": "/ˌmæk.roʊ.ek.əˈnɒm.ɪk/",
+    "simpleMeaning": "Relating to the big-picture economy: inflation, interest rates, GDP, and employment.",
+    "example": "Macroeconomic headwinds slowed down venture capital funding."
+  },
+  {
+    "term": "Microeconomic",
+    "aliases": ["microeconomics"],
+    "category": "Economics",
+    "pronunciation": "/ˌmaɪ.kroʊ.ek.əˈnɒm.ɪk/",
+    "simpleMeaning": "Relating to individual choices, household budgets, and how specific markets set prices.",
+    "example": "Microeconomics explains why ride-share prices surge on rainy nights."
+  },
+  {
+    "term": "Yield Curve",
+    "aliases": ["inverted yield curve"],
+    "category": "Finance",
+    "pronunciation": "/jiːld kɜːrv/",
+    "simpleMeaning": "A chart comparing interest rates on short-term vs long-term government bonds; an inverted curve often signals a recession.",
+    "example": "Bond traders watch the yield curve closely for recession warnings."
+  },
+  {
+    "term": "Hedge",
+    "aliases": ["hedging"],
+    "category": "Finance",
+    "pronunciation": "/hedʒ/",
+    "simpleMeaning": "Making an investment or bet specifically to reduce the risk of losing money on another position.",
+    "example": "Airlines hedge against rising fuel prices by locking in oil contracts."
+  },
+  {
+    "term": "Leverage",
+    "aliases": ["leveraged", "deleverage"],
+    "category": "Finance & Strategy",
+    "pronunciation": "/ˈlev.ər.ɪdʒ/",
+    "simpleMeaning": "Using borrowed money (or code/media) to multiply your potential impact or returns — and your risk.",
+    "example": "Code and media are permissionless leverage."
+  },
+  {
+    "term": "Solvency",
+    "aliases": ["insolvent", "solvent"],
+    "category": "Finance",
+    "pronunciation": "/ˈsɒl.vən.si/",
+    "simpleMeaning": "Having more total assets than debts so a company can survive long-term.",
+    "example": "Liquidity is having cash today; solvency is being worth more than you owe."
+  },
+  {
+    "term": "Reciprocal",
+    "aliases": ["reciprocity"],
+    "category": "Psychology & Law",
+    "pronunciation": "/rɪˈsɪp.rə.kəl/",
+    "simpleMeaning": "Mutual or given in return — when one side does something, the other responds in kind.",
+    "example": "Trade deals rely on reciprocal tariff reductions."
+  },
+  {
+    "term": "Altruism",
+    "aliases": ["altruistic"],
+    "category": "Philosophy",
+    "pronunciation": "/ˈæl.tru.ɪ.zəm/",
+    "simpleMeaning": "Selflessly caring for and helping others without expecting anything in return.",
+    "example": "Effective altruism tries to use data to do the most good per dollar."
+  },
+  {
+    "term": "Pragmatism",
+    "aliases": [],
+    "category": "Philosophy",
+    "pronunciation": "/ˈpræɡ.mə.tɪ.zəm/",
+    "simpleMeaning": "Judging ideas by their practical real-world results rather than abstract ideology.",
+    "example": "Engineering requires pragmatism: use whatever tool solves the user's problem."
+  },
+  {
+    "term": "Equilibrium",
+    "aliases": ["nash equilibrium"],
+    "category": "Economics & Science",
+    "pronunciation": "/ˌiː.kwɪˈlɪb.ri.əm/",
+    "simpleMeaning": "A balanced state where opposing forces cancel out and nobody has an incentive to change.",
+    "example": "In a Nash equilibrium, no player can do better by changing their strategy alone."
+  },
+  {
+    "term": "Path Dependence",
+    "aliases": ["path-dependent"],
+    "category": "Economics & History",
+    "pronunciation": "/pɑːθ dɪˈpen.dəns/",
+    "simpleMeaning": "When past decisions lock you into a path that is hard to change today, even if a better option exists.",
+    "example": "The QWERTY keyboard layout persists because of path dependence."
+  },
+  {
+    "term": "Overton Window",
+    "aliases": [],
+    "category": "Politics",
+    "pronunciation": "/ˈoʊ.vər.tən ˈwɪn.doʊ/",
+    "simpleMeaning": "The range of political or social ideas that the public considers acceptable to discuss right now.",
+    "example": "Podcasts often shift the Overton window on topics mainstream TV avoids."
+  },
+  {
+    "term": "Red Herring",
+    "aliases": [],
+    "category": "Rhetoric",
+    "pronunciation": "/red ˈher.ɪŋ/",
+    "simpleMeaning": "A misleading clue or distraction that pulls attention away from the real issue.",
+    "example": "Focusing on a minor typo in the report was a red herring."
+  },
+  {
+    "term": "Strawman",
+    "aliases": ["straw man", "steelman"],
+    "category": "Rhetoric",
+    "pronunciation": "/ˈstrɔː.mæn/",
+    "simpleMeaning": "Distorting someone's argument into a weak caricature so it's easy to knock down (opposite: steelman).",
+    "example": "Instead of attacking a strawman, try to steelman your opponent's best point."
+  },
+  {
+    "term": "Ad Hominem",
+    "aliases": [],
+    "category": "Rhetoric",
+    "pronunciation": "/ˌæd ˈhɒm.ɪ.nem/",
+    "simpleMeaning": "Attacking the person making an argument instead of addressing the argument itself.",
+    "example": "Calling the speaker 'clueless' without refuting their data is an ad hominem."
+  },
+  {
+    "term": "Cognitive Load",
+    "aliases": [],
+    "category": "Psychology",
+    "pronunciation": "/ˈkɒɡ.nɪ.tɪv loʊd/",
+    "simpleMeaning": "The amount of mental effort your working memory is using at any given moment.",
+    "example": "Clean UI design reduces cognitive load so users don't feel overwhelmed."
+  },
+  {
+    "term": "Dopamine",
+    "aliases": ["dopaminergic"],
+    "category": "Neuroscience",
+    "pronunciation": "/ˈdoʊ.pə.miːn/",
+    "simpleMeaning": "A brain chemical tied to motivation, anticipation, craving, and reward.",
+    "example": "Infinite scroll feeds trigger constant small spikes of dopamine."
+  },
+  {
+    "term": "Homeostasis",
+    "aliases": ["homeostatic"],
+    "category": "Biology",
+    "pronunciation": "/ˌhoʊ.mi.oʊˈsteɪ.sɪs/",
+    "simpleMeaning": "The body's automatic effort to keep internal conditions (like temperature and blood sugar) stable.",
+    "example": "Sweating when hot is how your body maintains homeostasis."
+  },
+  {
+    "term": "Placebo Effect",
+    "aliases": ["placebo"],
+    "category": "Medicine",
+    "pronunciation": "/pləˈsiː.boʊ/",
+    "simpleMeaning": "When a patient feels real improvement from a fake treatment simply because they believe it will work.",
+    "example": "Clinical trials test new drugs against a placebo to prove real effectiveness."
+  },
+  {
+    "term": "Double-Blind",
+    "aliases": [],
+    "category": "Science",
+    "pronunciation": "/ˌdʌb.əl ˈblaɪnd/",
+    "simpleMeaning": "An experiment where neither the participants nor the researchers know who got the real treatment vs placebo.",
+    "example": "Double-blind randomized trials are the gold standard in medicine."
+  },
+  {
+    "term": "Meta-Analysis",
+    "aliases": [],
+    "category": "Science",
+    "pronunciation": "/ˈmet.ə əˈnæl.ə.sɪs/",
+    "simpleMeaning": "A study that combines and statistically analyzes results from many previous independent studies.",
+    "example": "A meta-analysis of 40 trials gives much stronger evidence than one small paper."
+  },
+  {
+    "term": "P-Value",
+    "aliases": ["statistical significance"],
+    "category": "Statistics",
+    "pronunciation": "/ˈpiː ˌvæl.juː/",
+    "simpleMeaning": "The probability that a study's result happened purely by random luck (lower means more convincing).",
+    "example": "A p-value below 0.05 is traditionally treated as statistically significant."
+  },
+  {
+    "term": "Signal-to-Noise Ratio",
+    "aliases": ["signal to noise"],
+    "category": "Information",
+    "pronunciation": "/ˈsɪɡ.nəl tuː nɔɪz/",
+    "simpleMeaning": "How much useful truth or insight you get compared to useless chatter and distractions.",
+    "example": "Curated newsletters have a higher signal-to-noise ratio than social feeds."
+  },
+  {
+    "term": "Information Asymmetry",
+    "aliases": [],
+    "category": "Economics",
+    "pronunciation": "/ˌɪn.fərˈmeɪ.ʃən eɪˈsɪm.ə.tri/",
+    "simpleMeaning": "When one side in a deal knows far more than the other (like a used-car seller vs buyer).",
+    "example": "Online reviews helped reduce information asymmetry for shoppers."
+  },
+  {
+    "term": "Tragedy of the Commons",
+    "aliases": [],
+    "category": "Economics",
+    "pronunciation": "/ˈtrædʒ.ə.di əv ðə ˈkɒm.ənz/",
+    "simpleMeaning": "When individuals overuse a shared public resource for personal gain until it's ruined for everyone.",
+    "example": "Overfishing international oceans is a classic tragedy of the commons."
+  },
+  {
+    "term": "Singularity",
+    "aliases": ["technological singularity"],
+    "category": "AI & Futurism",
+    "pronunciation": "/ˌsɪŋ.ɡjʊˈlær.ə.ti/",
+    "simpleMeaning": "A hypothetical future point where AI improves itself so fast that human life changes beyond recognition.",
+    "example": "Sci-fi authors and AI researchers often debate how close the singularity is."
+  },
+  {
+    "term": "Agentic",
+    "aliases": ["ai agent"],
+    "category": "AI & Tech",
+    "pronunciation": "/eɪˈdʒen.tɪk/",
+    "simpleMeaning": "Capable of taking independent multi-step actions and using tools to achieve a goal, not just answering prompts.",
+    "example": "Agentic workflows can browse, write code, and test it on their own."
+  },
+  {
+    "term": "Multimodal",
+    "aliases": [],
+    "category": "AI & Tech",
+    "pronunciation": "/ˌmʌl.tiˈmoʊ.dəl/",
+    "simpleMeaning": "An AI system that can understand and generate multiple formats together: text, images, audio, and video.",
+    "example": "Multimodal models can watch a video and answer questions about what happened."
+  },
+  {
+    "term": "Quantization",
+    "aliases": ["quantized"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˌkwɒn.taɪˈzeɪ.ʃən/",
+    "simpleMeaning": "Compressing an AI model's numbers to lower precision so it runs faster and fits on smaller devices.",
+    "example": "4-bit quantization lets a large model run locally on a laptop."
+  },
+  {
+    "term": "RAG",
+    "aliases": ["retrieval-augmented generation"],
+    "category": "AI & Tech",
+    "pronunciation": "/ræɡ/",
+    "simpleMeaning": "Retrieval-Augmented Generation — letting an AI search your up-to-date documents before answering.",
+    "example": "Using RAG keeps chatbot answers grounded in your company's actual handbook."
+  },
+  {
+    "term": "Open Weights",
+    "aliases": ["open-weight"],
+    "category": "AI & Tech",
+    "pronunciation": "/ˈoʊ.pən weɪts/",
+    "simpleMeaning": "AI models whose trained parameters are publicly released so anyone can download and run them locally.",
+    "example": "Open-weights models give startups control over privacy and hosting costs."
+  },
+  {
+    "term": "Proprietary",
+    "aliases": [],
+    "category": "Business & Tech",
+    "pronunciation": "/prəˈpraɪ.ə.tər.i/",
+    "simpleMeaning": "Privately owned and closed-source, protected as a company's exclusive secret or IP.",
+    "example": "Their recommendation engine uses a proprietary algorithm."
+  },
+  {
+    "term": "Cognitive Bias",
+    "aliases": ["biases"],
+    "category": "Psychology",
+    "pronunciation": "/ˈkɒɡ.nɪ.tɪv ˈbaɪ.əs/",
+    "simpleMeaning": "A predictable mental shortcut or blind spot that skews our judgment away from pure logic.",
+    "example": "Loss aversion is a cognitive bias where losing $100 hurts more than winning $100 feels good."
+  },
+  {
+    "term": "Intrinsic Motivation",
+    "aliases": ["intrinsic", "extrinsic"],
+    "category": "Psychology",
+    "pronunciation": "/ɪnˈtrɪn.zɪk/",
+    "simpleMeaning": "Doing something because it is genuinely enjoyable or meaningful to you, rather than for an outside reward.",
+    "example": "Curiosity is a powerful form of intrinsic motivation."
+  },
+  {
+    "term": "Metacognition",
+    "aliases": ["metacognitive"],
+    "category": "Psychology",
+    "pronunciation": "/ˌmet.ə.kɒɡˈnɪʃ.ən/",
+    "simpleMeaning": "Thinking about your own thinking — noticing how you learn, reason, or make mistakes.",
+    "example": "Journaling builds metacognition by letting you spot your own blind spots."
+  },
+  {
+    "term": "Resilience",
+    "aliases": ["resilient"],
+    "category": "Psychology & Tech",
+    "pronunciation": "/rɪˈzɪl.i.əns/",
+    "simpleMeaning": "The ability to recover quickly from shocks, failures, or difficult situations.",
+    "example": "Distributed cloud systems are designed for resilience during server outages."
+  },
+  {
+    "term": "Mitigate",
+    "aliases": ["mitigation", "mitigated"],
+    "category": "Academic",
+    "pronunciation": "/ˈmɪt.ɪ.ɡeɪt/",
+    "simpleMeaning": "To reduce the severity, harm, or risk of something bad happening.",
+    "example": "Diversifying your portfolio helps mitigate market downturns."
+  },
+  {
+    "term": "Catalyst",
+    "aliases": ["catalyze"],
+    "category": "Science & Business",
+    "pronunciation": "/ˈkæt.əl.ɪst/",
+    "simpleMeaning": "An event, person, or substance that triggers or speeds up a major change.",
+    "example": "Remote work was the catalyst for a massive shift in commercial real estate."
+  },
+  {
+    "term": "Inflection Point",
+    "aliases": [],
+    "category": "Strategy",
+    "pronunciation": "/ɪnˈflek.ʃən pɔɪnt/",
+    "simpleMeaning": "A turning point where the direction or speed of growth changes dramatically.",
+    "example": "Falling battery prices created an inflection point for electric vehicles."
+  },
+  {
+    "term": "Secular Trend",
+    "aliases": ["secular"],
+    "category": "Finance",
+    "pronunciation": "/ˈsek.jə.lər trend/",
+    "simpleMeaning": "A long-term structural shift lasting decades, not just a short-term seasonal or business cycle.",
+    "example": "Aging populations are a secular trend reshaping healthcare."
+  },
+  {
+    "term": "Cyclical",
+    "aliases": ["counter-cyclical"],
+    "category": "Economics",
+    "pronunciation": "/ˈsɪk.lɪ.kəl/",
+    "simpleMeaning": "Rising and falling repeatedly with the ups and downs of the broader economy.",
+    "example": "Luxury travel and car sales are cyclical industries."
+  },
+  {
+    "term": "Bifurcation",
+    "aliases": ["bifurcate", "bifurcated"],
+    "category": "Academic",
+    "pronunciation": "/ˌbaɪ.fəˈkeɪ.ʃən/",
+    "simpleMeaning": "Splitting into two distinct branches or diverging paths.",
+    "example": "We're seeing a bifurcation in the job market between AI-skilled workers and everyone else."
+  },
+  {
+    "term": "Egalitarian",
+    "aliases": ["egalitarianism"],
+    "category": "Society",
+    "pronunciation": "/ɪˌɡæl.ɪˈteə.ri.ən/",
+    "simpleMeaning": "Believing in or promoting equal rights, status, and opportunities for all people.",
+    "example": "Flat company hierarchies aim for an egalitarian culture."
+  },
+  {
+    "term": "Paternalism",
+    "aliases": ["paternalistic"],
+    "category": "Politics",
+    "pronunciation": "/pəˈtɜː.nəl.ɪ.zəm/",
+    "simpleMeaning": "When an authority restricts people's freedom 'for their own good', like a parent over a child.",
+    "example": "Critics argue strict sugar taxes cross into government paternalism."
+  },
+  {
+    "term": "Subjugation",
+    "aliases": ["subjugate"],
+    "category": "History",
+    "pronunciation": "/ˌsʌb.dʒəˈɡeɪ.ʃən/",
+    "simpleMeaning": "Bringing a group or nation under complete control or domination.",
+    "example": "History podcasts often examine empires and the subjugation of local populations."
+  },
+  {
+    "term": "Unilateral",
+    "aliases": ["unilaterally"],
+    "category": "Geopolitics",
+    "pronunciation": "/ˌjuː.nɪˈlæt.ər.əl/",
+    "simpleMeaning": "Done or decided by one person or country alone, without consulting others.",
+    "example": "The company made a unilateral change to its pricing terms."
+  },
+  {
+    "term": "Jurisdiction",
+    "aliases": ["jurisdictional"],
+    "category": "Law",
+    "pronunciation": "/ˌdʒʊə.rɪsˈdɪk.ʃən/",
+    "simpleMeaning": "The official legal authority to make laws and enforce decisions in a specific area.",
+    "example": "Crypto exchanges face different rules depending on the country's jurisdiction."
+  },
+  {
+    "term": "Litigation",
+    "aliases": ["litigate", "litigious"],
+    "category": "Law",
+    "pronunciation": "/ˌlɪt.ɪˈɡeɪ.ʃən/",
+    "simpleMeaning": "The process of taking a legal dispute to court to resolve it.",
+    "example": "Patent litigation between tech giants can drag on for years."
+  },
+  {
+    "term": "Subpoena",
+    "aliases": [],
+    "category": "Law",
+    "pronunciation": "/səˈpiː.nə/",
+    "simpleMeaning": "A formal legal order requiring someone to appear in court or hand over documents.",
+    "example": "Regulators issued a subpoena for internal emails."
+  },
+  {
+    "term": "Indemnify",
+    "aliases": ["indemnification", "indemnity"],
+    "category": "Law & Business",
+    "pronunciation": "/ɪnˈdem.nɪ.faɪ/",
+    "simpleMeaning": "To promise to compensate or legally protect someone if they suffer a loss or lawsuit.",
+    "example": "Cloud AI vendors now indemnify enterprise customers against copyright lawsuits."
+  }
+]

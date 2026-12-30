@@ -1,0 +1,49 @@
+{
+  "manifest_version": 3,
+  "name": "PodHelp — Live Podcast Terminology Assistant",
+  "short_name": "PodHelp",
+  "version": "1.0.0",
+  "description": "Listens to podcasts on YouTube and displays real-time meanings for heavy terminology in a side panel and floating side popup.",
+  "icons": {
+    "16": "icons/icon-16.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "permissions": [
+    "sidePanel",
+    "storage",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://api.dictionaryapi.dev/*"
+  ],
+  "action": {
+    "default_title": "Toggle PodHelp Side Panel",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "side_panel": {
+    "default_path": "sidepanel/sidepanel.html"
+  },
+  "background": {
+    "service_worker": "background/service-worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content/content.js"],
+      "css": ["content/overlay.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["dictionary/terminology.json", "icons/icon-48.png"],
+      "matches": ["https://www.youtube.com/*"]
+    }
+  ]
+}

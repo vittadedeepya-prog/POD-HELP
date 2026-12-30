@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PodHelp — Podcast Terminology Assistant</title>
+  <link rel="stylesheet" href="sidepanel.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <img src="../icons/icon-48.png" alt="PodHelp" class="brand-icon" />
+        <div>
+          <h1>PodHelp</h1>
+          <p class="tagline">Live podcast terminology</p>
+        </div>
+      </div>
+      <span id="status-pill" class="status-pill off">OFF</span>
+    </header>
+
+    <section class="controls">
+      <button id="toggle-listen-btn" class="primary-btn">
+        <span class="dot"></span>
+        <span id="toggle-listen-label">Turn On PodHelp</span>
+      </button>
+
+      <div class="secondary-controls">
+        <label class="switch-row" title="Show floating popup beside the YouTube video">
+          <input type="checkbox" id="toggle-overlay-chk" checked />
+          <span>Floating video popup</span>
+        </label>
+
+        <button id="mic-listen-btn" class="chip-btn" title="Use microphone if YouTube captions are unavailable">
+          🎙️ Mic Listen: Off
+        </button>
+      </div>
+    </section>
+
+    <section class="lookup-bar">
+      <input
+        type="text"
+        id="quick-search-input"
+        placeholder="Search or look up any tough word..."
+        autocomplete="off"
+      />
+      <button id="quick-lookup-btn" class="lookup-btn">Look up</button>
+    </section>
+
+    <nav class="tabs" role="tablist">
+      <button class="tab-btn active" data-tab="live">Live Feed <span id="live-count" class="count">0</span></button>
+      <button class="tab-btn" data-tab="saved">Saved <span id="saved-count" class="count">0</span></button>
+      <button class="tab-btn" data-tab="dictionary">Dictionary <span id="dict-count" class="count">0</span></button>
+    </nav>
+
+    <main class="content">
+      <!-- Live Feed Tab -->
+      <section id="tab-live" class="tab-panel active">
+        <div class="panel-toolbar">
+          <span class="hint">Auto-detects tough terms while watching YouTube</span>
+          <button id="clear-live-btn" class="text-btn">Clear</button>
+        </div>
+        <div id="live-list" class="card-list"></div>
+      </section>
+
+      <!-- Saved Tab -->
+      <section id="tab-saved" class="tab-panel">
+        <div class="panel-toolbar">
+          <span class="hint">Your bookmarked podcast vocabulary</span>
+          <button id="export-saved-btn" class="text-btn">Export JSON</button>
+        </div>
+        <div id="saved-list" class="card-list"></div>
+      </section>
+
+      <!-- Dictionary Tab -->
+      <section id="tab-dictionary" class="tab-panel">
+        <div class="panel-toolbar">
+          <span class="hint">Built-in PodHelp terminology dictionary</span>
+          <button id="add-word-toggle-btn" class="text-btn">+ Add Term</button>
+        </div>
+
+        <form id="add-term-form" class="add-form hidden">
+          <input type="text" id="new-term-input" placeholder="Term (e.g. Antifragile)" required />
+          <input type="text" id="new-category-input" placeholder="Category (e.g. Strategy)" />
+          <textarea id="new-meaning-input" rows="2" placeholder="Simple meaning..." required></textarea>
+          <button type="submit" class="primary-btn small">Save to Dictionary</button>
+        </form>
+
+        <div id="dictionary-list" class="card-list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script src="sidepanel.js"></script>
+</body>
+</html>
